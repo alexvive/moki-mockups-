@@ -1,5 +1,7 @@
 # MOKI® — Mockups in a Minute
 
+Live site: https://alexvive.github.io/moki-mockups-/
+
 A browser-based mockup generator in a single self-contained HTML file. No build step, no server, no dependencies — open it, drop in your artwork, and download the finished mockup.
 
 ## Highlights
@@ -23,3 +25,5 @@ A browser-based mockup generator in a single self-contained HTML file. No build 
 ---
 
 MOKI® — Mockups in a Minute · single-file mockup generator · EN / RU
+
+© 2026 Alex Vive. All rights reserved.
